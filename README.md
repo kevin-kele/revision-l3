@@ -67,3 +67,4 @@ git push -u origin main
 - "node: command not found" → Installe Node.js depuis https://nodejs.org (version LTS)
 - "git: command not found" → Installe Git depuis https://git-scm.com
 - Erreur npm install → Supprime node_modules et relance : rm -rf node_modules && npm install
+# revision-l3
